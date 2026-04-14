@@ -1,3 +1,225 @@
+#  AI Resume Analyzer (MERN Stack)
+
+A full-stack AI-powered Resume Analyzer that helps users evaluate their resumes against job descriptions and get intelligent insights, match scores, and improvement suggestions.
+
+---
+
+##  Project Overview
+
+This project allows users to upload their resumes (PDF), extract key information, and analyze it using AI models like OpenAI and Gemini. It compares resumes with job descriptions and provides meaningful feedback to improve chances of selection.
+
+The goal of this project is to simulate how modern hiring systems work and give users a real-world tool to optimize their resumes.
+
+---
+
+##  Features
+
+-  Upload Resume (PDF)
+-  AI-based Resume Analysis (OpenAI + Gemini)
+-  Match Percentage Calculation
+-  Extract Skills & Key Information
+-  Compare Resume with Job Description
+-  Suggestions for Improvement
+-  User Authentication (Login / Signup)
+-  Analysis History Tracking
+- Responsive UI
+
+---
+
+## Tech Stack
+
+### Frontend:
+- React.js
+- Tailwind CSS
+- Axios
+
+### Backend:
+- Node.js
+- Express.js
+
+### Database:
+- MongoDB (MongoDB Atlas)
+
+### AI Integration:
+- OpenAI API
+- Google Gemini API
+
+### Deployment:
+- Backend: Render
+- Database: MongoDB Atlas
+
+---
+
+##  How It Works
+
+1. User uploads a resume (PDF format)
+2. Backend extracts text from the resume
+3. Extracted data is sent to AI (OpenAI / Gemini)
+4. AI analyzes:
+   - Skills
+   - Experience
+   - Keywords
+5. Resume is compared with Job Description
+6. System returns:
+   - Match percentage
+   - Missing skills
+   - Suggestions
+
+---
+
+##  Screenshots
+
+<!-- Add your screenshots here -->
+- Upload Page
+- Dashboard
+- Analysis Result
+
+---
+
+##  Live Demo
+
+👉 Coming Soon (Hosted on Render)
+
+---
+
+##  Project Structure
+
+
+
+
+AI-Resume-Analyzer/
+│
+├── frontend/                    # React Frontend
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/             # images, icons
+│   │   ├── components/         # reusable components
+│   │   ├── pages/              # pages (Login, Dashboard, Upload)
+│   │   ├── hooks/              # custom hooks
+│   │   ├── context/            # auth / global state
+│   │   ├── services/           # API calls (axios)
+│   │   ├── utils/              # helper functions
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   └── package.json
+│
+├── backend/                     # Node + Express Backend
+│   ├── controllers/             # business logic
+│   │   ├── authController.js
+│   │   ├── resumeController.js
+│   │   ├── analysisController.js
+│   │   └── historyController.js
+│   │
+│   ├── routes/                  # API routes
+│   │   ├── authRoutes.js
+│   │   ├── resumeRoutes.js
+│   │   ├── analysisRoutes.js
+│   │   └── historyRoutes.js
+│   │
+│   ├── models/                  # MongoDB models
+│   │   ├── User.js
+│   │   └── Analysis.js
+│   │
+│   ├── middleware/              # middleware
+│   │   ├── authMiddleware.js
+│   │   └── uploadMiddleware.js
+│   │
+│   ├── services/                # AI + external services
+│   │   ├── openaiService.js
+│   │   ├── geminiService.js
+│   │
+│   ├── utils/                   # helper utils
+│   │   ├── db.js
+│   │   └── pdfParser.js
+│   │
+│   ├── config/                  # config files
+│   │   └── env.js
+│   │
+│   ├── uploads/                 # resume files
+│   │
+│   ├── server.js                # entry point
+│   └── package.json
+│
+├── screenshots/                 # README screenshots
+│   ├── upload.png
+│   ├── dashboard.png
+│   └── login.png
+│
+├── .env                         # environment variables
+├── .gitignore
+├── README.md
+└── package.json
+
+
+
+
+---
+
+##  Key Highlights
+
+- Built a real-world AI-based application using MERN stack
+- Integrated OpenAI and Gemini APIs for intelligent analysis
+- Implemented secure authentication system using JWT
+- Designed scalable backend with proper MVC structure
+- Used MongoDB Atlas for cloud database management
+
+---
+
+##  Future Improvements
+
+-  Resume download report (PDF)
+-  Advanced analytics dashboard
+-  Better AI scoring system
+-  Dark mode UI
+-  Graph-based insights
+
+---
+
+##  Author
+
+**Mohammed Hasnain**
+
+---
+
+##  Final Note
+
+This project was built to understand real-world hiring systems and improve practical development skills by combining frontend, backend, and AI technologies into one complete application.
+
+
+
+## 📸 Screenshots
+
+
+## Home Page
+![screenshots/Home](image-1.png)
+
+##  sign up Page
+![screenshots/signup](image-2.png)
+
+
+##  Login Page
+!![Screenshots/Login](image-3.png)
+
+### Upload Page
+
+![screenshots/upload](image.png)
+
+
+## History And Result Page
+
+![screenshots/History Ans Result Page](image-4.png)
+![screenshots/History Ans Result Page](image-5.png)
+![screenshots/History Ans Result Page](image-6.png)
+![screenshots/History Ans Result Page](image-7.png)
+
+
+
+
+
+
+
+------------------------------------------------Second Readme 2------------------------------------------- ------------------------------------------------Second Readme 22--------------------------------------------
+
 # SkillScan AI — Resume Skill Gap Analyzer
 
 > A production-ready SaaS application that analyzes resumes against job descriptions using AI, providing ATS scores, skill gap analysis, missing keywords, and actionable improvement tips.
@@ -383,3 +605,6 @@ volumes:
 ---
 
 Built with ❤️ for job seekers worldwide.
+
+
+
